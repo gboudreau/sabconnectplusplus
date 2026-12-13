@@ -65,6 +65,7 @@
 				"scripts/content/common.js",
 				"third_party/webtoolkit/webtoolkit.base64.js"
 			],
+			"run_at": "document_end",
 			"all_frames": true
 		},
 
